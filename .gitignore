@@ -1,0 +1,26 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE
+.trae/
+
+# Large binary files
+cloudflared-windows-amd64.exe
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env

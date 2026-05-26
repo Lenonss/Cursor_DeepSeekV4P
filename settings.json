@@ -1,0 +1,12 @@
+{
+  "api_key": "sk-d059ac2dfef44800982d7deab25a7bc2",
+  "proxy_port": 8998,
+  "proxy_host": "127.0.0.1",
+  "upstream_url": "https://api.deepseek.com/v1/chat/completions",
+  "rate_limit_rate": 20,
+  "rate_limit_capacity": 6,
+  "rate_limit_period_seconds": 60,
+  "cloudflared_path": "cloudflared-windows-amd64.exe",
+  "auto_start_tunnel": true,
+  "python_path": ""
+}
