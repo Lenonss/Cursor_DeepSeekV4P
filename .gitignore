@@ -17,6 +17,10 @@ cloudflared-windows-amd64.exe
 build/
 dist/
 *.spec
+!build.spec
+
+# Release packages
+*.zip
 
 # OS generated files
 .DS_Store

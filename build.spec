@@ -1,0 +1,66 @@
+# -*- mode: python ; coding: utf-8 -*-
+
+a = Analysis(
+    ['main.py'],
+    pathex=[],
+    binaries=[],
+    datas=[
+        ('resources/icon.ico', 'resources'),
+        ('cloudflared-windows-amd64.exe', '.'),
+        ('settings.json', '.'),
+    ],
+    hiddenimports=[
+        'flask',
+        'requests',
+        'PySide6',
+        'app',
+        'app.config',
+        'app.proxy_server',
+        'app.tunnel_manager',
+        'app.download_manager',
+        'app.ui',
+        'app.ui.main_window',
+        'app.ui.status_panel',
+        'app.ui.log_panel',
+        'app.ui.settings_dialog',
+        'app.ui.styles',
+    ],
+    hookspath=[],
+    hooksconfig={},
+    runtime_hooks=[],
+    excludes=[
+        'tkinter',
+        'unittest',
+        'email',
+        'http',
+        'xml',
+        'pdb',
+    ],
+    no_warn=False,
+    win_no_prefer_redirects=False,
+    win_private_assemblies=False,
+)
+
+pyz = PYZ(a.pure)
+
+exe = EXE(
+    pyz,
+    a.scripts,
+    a.binaries,
+    a.datas,
+    [],
+    name='CursorDeepSeekProxy',
+    debug=False,
+    bootloader_ignore_signals=False,
+    strip=False,
+    upx=True,
+    upx_exclude=[],
+    runtime_tmpdir=None,
+    console=False,
+    disable_windowed_traceback=False,
+    argv_emulation=False,
+    target_arch=None,
+    codesign_identity=None,
+    entitlements_file=None,
+    icon='resources/icon.ico',
+)
